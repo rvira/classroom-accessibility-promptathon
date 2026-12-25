@@ -23,11 +23,9 @@ Instead of crowding the screen with multiple tabs, timers, and animations, Bulls
 
 ## Product Showcase Video
 
-<video src="https://raw.githubusercontent.com/rvira/classroom-accessibility-promptathon/main/media/bullseye-recruiter-showcase.mp4" poster="https://raw.githubusercontent.com/rvira/classroom-accessibility-promptathon/main/media/showcase-poster.png" controls preload="metadata" width="100%"></video>
+[![Watch Bullseye Showcase Video on YouTube](media/showcase-poster.png)](https://youtu.be/lc5uIryQR0k)
 
-[![Play Bullseye Showcase Video](media/showcase-poster.png)](https://github.com/rvira/classroom-accessibility-promptathon/blob/main/media/bullseye-recruiter-showcase.mp4)
-
-> **[Watch or download the showcase video (1:11 · 1080p)](media/bullseye-recruiter-showcase.mp4)**  
+> **[Watch on YouTube (1:11 · 1080p)](https://youtu.be/lc5uIryQR0k)**  
 > Includes burned in subtitles for sound off viewing. Covers the problem, *Now First* design philosophy, zero scroll workspace, 5 second catch up (`r`), 4 tier Socratic hints (`h`), Sensory Calm (`c`), live `EN / ES / ZH / HI` switching, instructor telemetry dashboard, and prototype benchmarks. *(Synthetic voiceover generated locally via VoiceStudio / OmniVoice.)*
 
 ---
